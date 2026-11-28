@@ -3,7 +3,7 @@
 Trabajo Práctico Integrador de Programación 4: sistema de pedidos de comida con backend FastAPI + SQLModel y frontend React + TypeScript.
 
 - **Repositorio:** https://github.com/jovelar/UTNFRSN_TUPaD_P4_TPI
-- **Video de demostración:** COMPLETAR_LINK_DEL_VIDEO
+- **Video de demostración:** https://www.youtube.com/watch?v=mqOlPWp-PJg
 
 ## Requisitos
 
